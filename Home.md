@@ -56,5 +56,6 @@
 Design a musical bot that is able to play rhythmic sounds in the keyboard.The machine should be portable and user friendly. The machine designed should not exceed the size of 2x2x2. The bot should be able to produce rhythmic sounds without any resistance from the arm. There should be an indicator present that will show whether the bot is turned ON or OFF. The weight of the bot must be such that it is not heavy and is portable. Budget for designing the bot must not exceed Rs.3000.
 
 # 2.CONCEPT DESIGN AND ARCHITECTURE  
+![image](https://user-images.githubusercontent.com/59929891/73628542-87674a00-4676-11ea-9e79-66f8a227066a.png)
  
  
