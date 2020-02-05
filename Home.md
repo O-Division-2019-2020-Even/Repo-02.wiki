@@ -62,5 +62,8 @@ Design a musical bot that is able to play rhythmic sounds in the keyboard.The ma
 ### MORPHOLOGICAL-CHART
 ![image](https://user-images.githubusercontent.com/59929891/73766832-9ea05780-479c-11ea-9fa9-927a21ed4993.png)
 
+### CONCEPT GENERATION
+concept 1.
+
  
  
