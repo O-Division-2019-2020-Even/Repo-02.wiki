@@ -84,6 +84,10 @@ FINAL CONCEPT
 ![image](https://user-images.githubusercontent.com/59929891/73863194-b7287480-4865-11ea-95c2-480e37c19a48.png)
 
 
+CONCEPT SELECTION
+A)WEIGHTAGE TO OBJECTIVE
+ 
+
 
 
 
