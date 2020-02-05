@@ -64,20 +64,25 @@ Design a musical bot that is able to play rhythmic sounds in the keyboard.The ma
 
 ### CONCEPT GENERATION
 concept 1.
+
 ![image](https://user-images.githubusercontent.com/59929891/73860636-d7eecb00-4861-11ea-94f2-e73f50cffe47.png)
 
 concept 2.
+
 ![image](https://user-images.githubusercontent.com/59929891/73861055-8266ee00-4862-11ea-8d52-4554a2b3844a.png)
 
 concept 3.
+
 ![image](https://user-images.githubusercontent.com/59929891/73861639-50a25700-4863-11ea-8703-5392146d789c.png)
 
 concept 4.
-![image](https://user-images.githubusercontent.com/59929891/73862082-05d50f00-4864-11ea-982c-3d4d292bf0d4.png)
 
-concept 5.
 ![image](https://user-images.githubusercontent.com/59929891/73862816-19cd4080-4865-11ea-9862-9e34424fdc32.png)
 
+
+concept 5.
+
+![image](https://user-images.githubusercontent.com/59929891/73862082-05d50f00-4864-11ea-982c-3d4d292bf0d4.png)
 FINAL CONCEPT
 
 
