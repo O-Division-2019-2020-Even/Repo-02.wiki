@@ -106,6 +106,56 @@ A)WEIGHTAGE TO OBJECTIVE
 
 
 
+C)JUSTIFICATION:
+
+
+|concept 1|objective|score given|justification|
+|---------|---------|-----------|-------------|
+||ease of use|-|can play only fixed tunes,cant play more than one|
+||portability|-|we should see to it that not even a single finger is damaged while moving|
+||cost|+| depends on the materials used|
+||durability|0|it is durable|
+||use of standard parts|-|motor for pressing but no horizontal movement|
+||efficiency|-|fingers are fixed thus limiting the number of tunes that can be played|
+
+|concept 2|objective|score given|justification|
+|---------|---------|-----------|-------------|
+||ease of use|datum|easier movement because of rack and pinion mechanism|
+||portability|datum|it is portable|
+||cost|datum|depends on the materials used|
+||durability|datum|can be used for longer run|
+||use of standard parts|datum|motor for movement of fingers up and down and rack and pinion mechanism for horizontal movement|
+||efficiency|datum|can play more than one tune due to easier movement of fingers| 
+
+|concept 3|objective|score given|justification|
+|---------|---------|-----------|-------------|
+||ease of use|-| one switch on each keyboard|
+||portability|+|it is portable|
+||cost|-|as many motors are used might me more expensive|
+||durability|-|can be used depending on how long the motors run|
+||use of standard parts|+|as many motors as the no of keys on the keyboard are used|
+||efficiency|-|is efficient enough to play the desired tune|
+
+|concept 4|objective|score given|justification|
+|---------|---------|-----------|-------------|
+||ease of use|+|just one finger that can move and play multiple tunes|
+||portability|0|it is portable|
+||durability|+| as only one finger is used, chances of getting damaged are less|
+||use of standard parts|+|only one DC and one servo motor is used|
+||efficiency|++|as only one finger is used that can be moved in x-axis and one motor to press the key through finger, many tunes with proper rhythm can be played|
+
+|concept 5|objective|score given|justification|
+|---------|---------|-----------|-------------|
+||ease of use|-|fingers cant be moved|
+||portability|+|it is portable|
+||cost|0|depends on materials|
+||durability|-|as sensors are used, may get damaged easily|
+||use of standard parts|+|parts like motors,sensors etc used to build multiple fingers|
+||efficiency|-|fingers fixed and cant move thus limitig the number of tunes|
+
+
+
+
 
 
 
