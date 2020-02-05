@@ -101,6 +101,10 @@ A)WEIGHTAGE TO OBJECTIVE
  B)PUGH CHART
 
 
+![image](https://user-images.githubusercontent.com/59966406/73871834-94ea2300-4874-11ea-8131-25dd3c2260f3.png)
+
+
+
 
 
 
