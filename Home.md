@@ -67,6 +67,8 @@ concept 1.
 ![image](https://user-images.githubusercontent.com/59929891/73860636-d7eecb00-4861-11ea-94f2-e73f50cffe47.png)
 
 concept 2.
+![image](https://user-images.githubusercontent.com/59929891/73861055-8266ee00-4862-11ea-8d52-4554a2b3844a.png)
+
 
 
  
