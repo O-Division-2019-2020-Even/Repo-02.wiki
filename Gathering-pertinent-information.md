@@ -37,6 +37,13 @@ Using the vs1053 codec chip it has a MIDI player built into it (and can play mos
 
 
 
+![image](https://user-images.githubusercontent.com/59929891/73895138-8fa4cc80-48a4-11ea-9a27-55fd57055b6f.png)
 
+
+
+WHAT ARE THE EXISTING SOLUTIONS TO THIS PROBLEM
+
+
+1.	GuitarBot is, as the name implies, a guitar-playing robot that has three major components: the brains, strummer, and chord mechanism. The brains, comprised of an Arduino® Mega, specially-ordered PCB board, and several shields, serve to control the system. The strummer is essentially a pick that is pulled by a direct current motor with encoder attached to a belt. The chord mechanism is a series of solenoids that press down certain frets.
 
 
