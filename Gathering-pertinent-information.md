@@ -23,5 +23,11 @@ This is simple 3Dp beginner project for every one that has access to 3D printer.
 ![image](https://user-images.githubusercontent.com/59929891/73894870-d0e8ac80-48a3-11ea-8197-d86a0fb74e35.png)
 
 
+3.	Robotic drums
+You can slow down and speed up any drum beat with precision and ease. It can even play things a real human drummer could never do. The current plan is to program it with different drum beats and play guitar along with it. linear actuators (car door lock motors to be exact) are used, and Arduinos with motor controller shields simply for ease of use and duplication. The complete code for the drums was written on the arduino IDE software.
+
+
+
+
 
 
