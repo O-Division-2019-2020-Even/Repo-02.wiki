@@ -141,3 +141,5 @@ What all components & sub-components do you feel are needed for your project? Li
 
 
 What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
+
+![image](https://user-images.githubusercontent.com/59929891/73896640-92ee8700-48a9-11ea-8db4-f131c42aacc5.png)
