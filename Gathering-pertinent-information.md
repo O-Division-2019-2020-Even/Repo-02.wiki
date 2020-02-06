@@ -131,3 +131,6 @@ REFFERED WEBSITES:
 What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
 
+![image](https://user-images.githubusercontent.com/59929891/73896323-a9481300-48a8-11ea-8f85-8d1d869b9baf.png)
+
+
