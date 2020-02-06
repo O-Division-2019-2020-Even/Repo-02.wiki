@@ -64,5 +64,7 @@ HAVE YOU GONE THROUGH ANY DIY PROJECTS?
 1.The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact
 
 
+![image](https://user-images.githubusercontent.com/59929891/73895818-e4494700-48a6-11ea-8843-d56c631c305d.png)
+
 
 
