@@ -28,6 +28,10 @@ You can slow down and speed up any drum beat with precision and ease. It can eve
 
 
 
+![image](https://user-images.githubusercontent.com/59929891/73894989-23c26400-48a4-11ea-8c16-bdddc14fc4e4.png)
+
+
+
 
 
 
