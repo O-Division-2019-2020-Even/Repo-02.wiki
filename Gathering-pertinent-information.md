@@ -200,3 +200,13 @@ Online market places:
 COST ESTIMATION
 
 ![image](https://user-images.githubusercontent.com/59929891/73896852-3770c900-48aa-11ea-9be0-bb0ef817347e.png)
+
+
+ARTICLES RELATED
+
+https://www.electronicspecifier.com/robotics/the-robot-musicians
+A partnership between the Orchestra and The University of Manchester’s School of Electrical and Electronic Engineering, where Green is a Senior Lecturer, was formed. The aim was to develop a completely new, electronically controlled, acoustic instrument for use with schoolchildren and people with dementia. The instrument would enable children and dementia patients to participate in creating music, allowing them to get involved with writing and devising, alongside the Halle orchestra.Designed and built by the University’s technical apprentices, the Halléoojamaflipaphone was the first new musical instrument to be completed. A combination of tubular bells, zither, shakers, drums, cymbals and woodblocks, all controlled from a laptop, the Haleoojamaflipaphone can play anything from Beethoven to hip hop.
+
+
+2.https://www.researchgate.net/publication/228798965_Integrating_hyperinstruments_musical_robots_machine_musicianship_for_North_Indian_classical_music
+Integrating hyperinstruments, musical robots & machine musicianship for North Indian classical music.This describes a system enabling a human to perform music with a robot in real-time, in the context of North Indian classical music. Modify a traditional acoustic sitar into a hyperinstrument in order to capture performance gestures for musical analysis. A custom built four-armed robotic Indian drummer was built using a microchip, solenoids, aluminum and folk frame drums. Algorithms written towards “intelligent” machine musicianship are described. The final goal of this research is to have a robotic drummer accompany a professional human sitar player live in performance.
