@@ -67,4 +67,10 @@ HAVE YOU GONE THROUGH ANY DIY PROJECTS?
 ![image](https://user-images.githubusercontent.com/59929891/73895818-e4494700-48a6-11ea-8843-d56c631c305d.png)
 
 
+2.Robotic drum:
+This drumming robot consists of two drumsticks controlled by an Arduino, and all of the beats will be written directly into the software of the Arduino. The drivetrain operating the drumsticks functions by turning a spindle/driveshaft which pulls a string that draws the drumstick down to the surface for a strike. After the strike, a return spring will draw the drumstick up while unwinding the spindle to be ready for another strike. The motors are turned on and off by the Arduino via TIP120 transistors and powered by 6-volt lantern batteries wired in series to 12-volts
+
+
+
+
 
