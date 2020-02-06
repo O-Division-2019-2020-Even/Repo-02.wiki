@@ -20,6 +20,7 @@ Make a simple robotic one finger piano plinker using two servos, Arduino Uno, so
 This is simple 3Dp beginner project for every one that has access to 3D printer. Additional what you need is: Arduino or any other programmable platform to control servo xylophone or similar instrument (you can also improvise; Now you only need 8 screws to screw the top and bottom servo, and press fit the top servo to bottom servos servo horn. To reduce stress to the servo, the "drumstick" is held only by rubber If your base is to light drill some hole and glue in some heavy material or use some tape.
 
 
+![image](https://user-images.githubusercontent.com/59929891/73894870-d0e8ac80-48a3-11ea-8197-d86a0fb74e35.png)
 
 
 
