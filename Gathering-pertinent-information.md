@@ -143,3 +143,56 @@ What all components & sub-components do you feel are needed for your project? Li
 What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
 ![image](https://user-images.githubusercontent.com/59929891/73896640-92ee8700-48a9-11ea-8db4-f131c42aacc5.png)
+
+
+1.	Used a fishing pole and cut a couple of short sections to slide outside two longer pieces.
+
+
+2.	wood connectors.
+
+
+3.	aluminum holder
+
+
+4.	different kinds of motor like servo,stepper etc
+
+
+5.	standard size servo for the slider
+
+
+6.	Arduino Uno
+
+
+7.	Uno 5vcc,gnd and signal pins
+
+
+8.	Power source.
+
+
+Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
+
+
+Local market places :
+1.Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+
+
+2.Tweaklabs : Over exploration lab, KLE Technological University campus, Hubli
+
+
+3.Sunil electronics : Durgadbail
+
+
+Online market places:
+
+
+1.Amazon India
+
+
+2.Flipkart
+
+
+3.Bangood
+
+
+4.Robokart
+
