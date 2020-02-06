@@ -81,4 +81,9 @@ This drumming robot consists of two drumsticks controlled by an Arduino, and all
 Used a fishing pole and cut a couple of short sections to slide outside two longer pieces. Then epoxied them too some wood connectors. Connected the two outside sliding pieces with a wooden platform on which is mounted the aluminum holder of the finger servo. Made a single joint finger from chopsticks and mounted that to a servo. So one servo for the finger and one standard size servo for the slider. Connect two servos directly to Arduino Uno 5vcc,gnd and signal pins
 
 
+![image](https://user-images.githubusercontent.com/59929891/73896024-8cf7a680-48a7-11ea-8a1a-d729b7c5a210.png)
+
+
+
+
 
