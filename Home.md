@@ -27,27 +27,30 @@
 
 |sl.no|objective|
 |-----|---------|
-|1.|We need to design a musical bot which is capable of playing the musical instrument-_keyboard_|
+|1.|We need to design a musical bot which is capable of playing the musical instrument melodiously-_keyboard_|
 |2.|The machine should be portable.|
-|3.|The musical bot should be able to play at least one tune on the keyboard and it should be able to amplify it. |
-|4.|The musical bot built should be user-friendly.|
+|3.|The musical bot should be able to play 1-2 tunes on the keyboard|
+|4.|There should be no sound produced in the movement|
+|5.|The musical bot built should be user-friendly.|
 
 1.4 IDENTIFYING CONSTRAINTS.
 
 |sl.no|constraints|
 |-----|-----------|
-|1.|It should be able to play atleast one tone.|
+|1.|It should be able to play 1-2 tunes.|
 |2.|plastic/wood should be used for support|
 |3.|The set duration for the musical bot to play the tune is 30-45 seconds|
-|4.|The size of the musical bot should not exceed 2x2x2|
-|5.|The weight of the bot should be such that it is not that heavy and is portable|
+|4.|The size of the musical bot should not exceed 2x2x2 ft|
+|5.|The bot should be portable|
 |6.|The budget of the musical bot should not exceed Rs.3000|
+|7.|The time for completion of the project should not exceed 12 weeks|
+|8.|The bot should not exceed the weight 2-2.5 kg|
 
 1.6 IDENTIFYING FUNCTIONS
 
 |sl.no|functions|
 |-----|---------|
-|1.|It will be having a LED indicator to show if the bot is turned ON or turned OFF.|
+|1.|It will be having an indicator to show if the bot is turned ON or turned OFF.|
 |2.|It will be able to produce a proper rhythm.|
 |3.|If there are two notes it will be able to shift from one note to the other without resistance|
 |4.|The bot will be able to sense if the key has been pressed properly|
