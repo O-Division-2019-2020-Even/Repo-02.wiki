@@ -73,4 +73,5 @@ This drumming robot consists of two drumsticks controlled by an Arduino, and all
 
 
 
+![image](https://user-images.githubusercontent.com/59929891/73895907-37bb9500-48a7-11ea-918a-97359aa940ff.png)
 
