@@ -54,4 +54,15 @@ WHAT ARE THE EXISTING SOLUTIONS TO THIS PROBLEM
  This concept was first tested using a simple prototype shown in picture with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.
 
 
+![image](https://user-images.githubusercontent.com/59929891/73895710-84eb3700-48a6-11ea-9ceb-cba605b6bc09.png)
+
+
+
+HAVE YOU GONE THROUGH ANY DIY PROJECTS?
+
+
+1.The Robot Guitar appears to have the standard four knobs for individual pickup volume and tone controls; however, in place of the bridge pickup tone knob, there is the Master Control Knob (MCK). The control functions like a “push-pull” knob: when in the down position, it functions like a standard control. When in the up position, however, the MCK is what coordinates the automatic tuning for the guitar by sending the information and power to the neck PCB through the strings. Then the PCB activates the robot tuners by contact
+
+
+
 
