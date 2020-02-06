@@ -86,4 +86,45 @@ Used a fishing pole and cut a couple of short sections to slide outside two long
 
 
 
+REFFERED WEBSITES:
+1.https://www.instructables.com/id/Robotic-Piano-Player/ 
+
+
+2.https://www.altpress.com/news/shimon-robot-music-band/
+
+
+3.https://www.instructables.com/id/Arduino-As-a-Piano/
+
+
+4.https://www.instructables.com/id/GuitarBot/
+
+
+5.http://guyhoffman.com/shimon-robotic-musician/
+
+
+6.https://www.amazon.in/dp/B07MNLJ95P/ref=cm_sw_r_cp_apa_i_ToguCb2FJ12CV
+
+7.https://www.foxnews.com/tech/robotic-musician-listens-and-creates-his-own-music
+
+
+8.https://www.electronicspecifier.com/robotics/the-robot-musicians
+
+
+9.https://youtu.be/39YUvCqxPSs
+
+
+10.https://www.instructables.com/id/Xylophone-Robot/
+
+
+11.https://www.instructables.com/id/How-to-make-a-RockBand-Guitar-playing-Robot/
+
+
+12.https://www.instructables.com/id/Arduino-Drum-Man/%E2%98%9D%F0%9F%8F%BBloot
+
+
+13.https://makezine.com/projects/make-robotic-drum-using-arduino-uno/
+
+
+14.https://www.freetronics.com.au/blogs/news/6597687-make-your-own-arduino-controlled-robotic-drum-kit#.XFHIlB7hWDY
+
 
