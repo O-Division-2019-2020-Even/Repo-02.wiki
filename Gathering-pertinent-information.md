@@ -32,6 +32,11 @@ You can slow down and speed up any drum beat with precision and ease. It can eve
 
 
 
+4.	Robotic guitar bot
+Using the vs1053 codec chip it has a MIDI player built into it (and can play most any audio file- MP3, AAC, Ogg Vorbis, WMA, MIDI, FLAC, WAV. it can also record). Just send serial data to it, and it outputs stereo audio.   
+
+
+
 
 
 
