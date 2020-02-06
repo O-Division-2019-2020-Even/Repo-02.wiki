@@ -59,6 +59,13 @@ Design a musical bot that is able to play rhythmic sounds in the keyboard.The ma
 ### FUNCTION TREE
 ![image](https://user-images.githubusercontent.com/59929891/73628542-87674a00-4676-11ea-9e79-66f8a227066a.png)
 
+
+### FUNCTION CLUSTERING
+
+![image](https://user-images.githubusercontent.com/59929891/73897087-e57c7300-48aa-11ea-8699-53c4fd35636c.png)
+
+
+
 ### MORPHOLOGICAL-CHART
 ![image](https://user-images.githubusercontent.com/59929891/73766832-9ea05780-479c-11ea-9fa9-927a21ed4993.png)
 
