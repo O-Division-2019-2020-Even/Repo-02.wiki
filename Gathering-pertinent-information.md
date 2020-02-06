@@ -47,3 +47,11 @@ WHAT ARE THE EXISTING SOLUTIONS TO THIS PROBLEM
 1.	GuitarBot is, as the name implies, a guitar-playing robot that has three major components: the brains, strummer, and chord mechanism. The brains, comprised of an Arduino® Mega, specially-ordered PCB board, and several shields, serve to control the system. The strummer is essentially a pick that is pulled by a direct current motor with encoder attached to a belt. The chord mechanism is a series of solenoids that press down certain frets.
 
 
+![image](https://user-images.githubusercontent.com/59929891/73895641-46557c80-48a6-11ea-843b-1529b6ad0006.png)
+
+
+2.	Robotic tabala
+ This concept was first tested using a simple prototype shown in picture with three fingered hands allowing the production of a basic rhythm on the tabla.The prototype was controlled by a PLC to allow for faster development.
+
+
+
