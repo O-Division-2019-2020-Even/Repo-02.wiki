@@ -48,7 +48,7 @@
 
 6.
 
-![image](https://user-images.githubusercontent.com/60000877/74860540-db5c7900-536e-11ea-8ecf-85aadf7e37f0.png)
+
 
 
 
