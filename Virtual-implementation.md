@@ -20,8 +20,16 @@
 
 
 ### 3-D modelling 
-1
+1.
+
+
+![image](https://user-images.githubusercontent.com/60000877/74859410-f7f7b180-536c-11ea-9bb2-2719c476bd52.png)
+
 2.
+
+
+
+
 
 
 
