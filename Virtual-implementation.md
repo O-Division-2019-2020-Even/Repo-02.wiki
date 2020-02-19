@@ -21,6 +21,8 @@
 
 ### 3-D modelling 
 1.
+![image](https://user-images.githubusercontent.com/60000877/74858177-e6ada580-536a-11ea-960e-2cd376e6876d.png)
+
 
 
 
