@@ -16,7 +16,15 @@
 3. a combined circuit diagram with only one aurdino
 
 
-![image](https://user-images.githubusercontent.com/59929891/74856763-a816eb80-5368-11ea-9c2f-f3cd59bfca61.png)### 
+![image](https://user-images.githubusercontent.com/59929891/74856763-a816eb80-5368-11ea-9c2f-f3cd59bfca61.png)
+
+
+### 3-D modelling 
+1.
+
+
+
+
 
 
 
