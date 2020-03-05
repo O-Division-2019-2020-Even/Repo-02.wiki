@@ -72,11 +72,6 @@
 ![image](https://user-images.githubusercontent.com/59966406/74861932-2a0b1280-5371-11ea-9879-106c2943799e.png)
 
 
-### bill of materials 
-
-
-![image](https://user-images.githubusercontent.com/59966406/74897741-01f5d080-53be-11ea-8319-755dc1d26052.png)
-
 
 
 
