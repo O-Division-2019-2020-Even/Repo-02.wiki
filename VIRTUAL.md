@@ -14,4 +14,4 @@
 * components required for the vertical movement:
 * servo motor
 * arduino
-* wires for connection
+* wires for connection 
