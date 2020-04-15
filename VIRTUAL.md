@@ -16,3 +16,5 @@
 * arduino
 * wires for connection 
 ![image](https://user-images.githubusercontent.com/59929891/79370764-dc75e500-7f70-11ea-920f-787c7b17431a.png)
+
+* a combined circuit involving all the components.
