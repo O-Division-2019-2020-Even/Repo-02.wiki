@@ -1,4 +1,7 @@
-###  CIRCUIT DIAGRAM
+# Virtual implementation mainly involves:
+
+
+1.###  CIRCUIT DIAGRAM
 1. circuit diagram with a dc motor for the horizontal movement 
 
 
