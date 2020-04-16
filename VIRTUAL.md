@@ -30,3 +30,5 @@ the vertical sub-system
 ![image](https://user-images.githubusercontent.com/59929891/79414056-47520b00-7fc7-11ea-8f27-caffcfae064e.png)
 the horixontal sub-system
 ![image](https://user-images.githubusercontent.com/59929891/79414248-c21b2600-7fc7-11ea-8f78-0430aa6472f2.png)
+assembly of both the sub-systems
+![image](https://user-images.githubusercontent.com/59929891/79414377-11f9ed00-7fc8-11ea-97ca-54c9b770b262.png)
