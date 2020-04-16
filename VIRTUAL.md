@@ -35,6 +35,8 @@ the horixontal sub-system
 assembly of both the sub-systems
 ![image](https://user-images.githubusercontent.com/59929891/79414377-11f9ed00-7fc8-11ea-97ca-54c9b770b262.png)
 
+### bill of materials
+
 ### Flowchart for the two sub-systems combined
 ![image](https://user-images.githubusercontent.com/59929891/79422755-0f54c300-7fdb-11ea-8a05-06a37ac10294.png)
 
