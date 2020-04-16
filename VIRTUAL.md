@@ -19,3 +19,5 @@
 
 * a combined circuit involving all the components.
 ![image](https://user-images.githubusercontent.com/59929891/79371476-13002f80-7f72-11ea-9112-d3060e7a7aa5.png)
+
+### 3-D modelling subsystem and assembly
