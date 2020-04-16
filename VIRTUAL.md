@@ -37,6 +37,7 @@ assembly of both the sub-systems
 
 ### bill of materials
 ![image](https://user-images.githubusercontent.com/59929891/79424866-788a0580-7fde-11ea-9cbe-f1f804172962.png)
+![image](https://user-images.githubusercontent.com/59929891/79425893-fef31700-7fdf-11ea-8009-a81567c90d20.png)
 
 ### Flowchart for the two sub-systems combined
 ![image](https://user-images.githubusercontent.com/59929891/79422755-0f54c300-7fdb-11ea-8a05-06a37ac10294.png)
