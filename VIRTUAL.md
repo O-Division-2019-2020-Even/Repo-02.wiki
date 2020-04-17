@@ -48,6 +48,8 @@ assembly of both the sub-systems
 * horizontal movement.
 * vertical movement.
 ![image](https://user-images.githubusercontent.com/59929891/79539762-95890c00-80a4-11ea-9ecb-460717ba3ed7.png)
+![image](https://user-images.githubusercontent.com/59929891/79539904-d84ae400-80a4-11ea-9ed2-7433bf0d6463.png)
+
 
 
 ### Flowchart for the two sub-systems combined
