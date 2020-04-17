@@ -3,6 +3,8 @@
 1. 3-D modelling for all the sub-system parts and their assembly.
 1. Flowchart of the code that we are going to be using.
 1. bill of materials for all the sub-systems.
+1. Interface program specifications.
+1. flowchart for the code.
 1. complete code required.
 
 ### circuit connections.
@@ -92,3 +94,4 @@ void loop() {
 digitalWrite(ledPin,HIGH);
 
 /* playKey(according to the tune selected);
+};
