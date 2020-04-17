@@ -47,6 +47,7 @@ assembly of both the sub-systems
 * user interface.
 * horizontal movement.
 * vertical movement.
+![image](https://user-images.githubusercontent.com/59929891/79539762-95890c00-80a4-11ea-9ecb-460717ba3ed7.png)
 
 
 ### Flowchart for the two sub-systems combined
