@@ -25,7 +25,7 @@
 ![image](https://user-images.githubusercontent.com/59929891/79371476-13002f80-7f72-11ea-9112-d3060e7a7aa5.png)
 
 ### 3-D modelling subsystem and assembly
-![image](https://user-images.githubusercontent.com/59929891/79413158-cdb91d80-7fc4-11ea-9c9c-454bb9d4c7bb.png)
+
 ![image](https://user-images.githubusercontent.com/59929891/79413262-0f49c880-7fc5-11ea-9166-cece8930c6c5.png)
 ![image](https://user-images.githubusercontent.com/59929891/79413386-72d3f600-7fc5-11ea-9237-350e6f4510d3.png)
 ![image](https://user-images.githubusercontent.com/59929891/79413579-f261c500-7fc5-11ea-8039-bd23ca665867.png)
