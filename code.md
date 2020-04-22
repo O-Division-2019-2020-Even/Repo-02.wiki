@@ -54,3 +54,4 @@ playKey(71); playKey(60); playKey(83); playKey(170); delay(400); playKey(116); d
 ### the circuit connection made in thinker cad:
 
 ![image](https://user-images.githubusercontent.com/59929891/79955876-0497a380-849d-11ea-856e-2762dcee726b.png)
+
