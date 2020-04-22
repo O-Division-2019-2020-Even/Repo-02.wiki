@@ -43,5 +43,4 @@ assembly of both the sub-systems
 ![image](https://user-images.githubusercontent.com/59929891/79427012-9c9b1600-7fe1-11ea-897b-7349dcbba998.png)
 
 
-### Flowchart for the two sub-systems combined
-![image](https://user-images.githubusercontent.com/59929891/79422755-0f54c300-7fdb-11ea-8a05-06a37ac10294.png)
+
