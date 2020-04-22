@@ -1,4 +1,5 @@
-# Motor sizing
+# Motor sizing 
+
 ## SERVO MOTOR 1 (MG996r)
  mass  is
 40g->0.04kg
@@ -29,3 +30,15 @@ Rotation : 0°-180°
 
 Weight of motor : 9gm
 
+# Battery size
+### 1.SG90
+Voltage -> 4.8-6V(5V typically)
+
+Current (typical during the movement) -> 100-250 mA
+
+ Current (stall) ->360mA
+### 2.MG996r
+
+Voltage -> 4.8-6.6V(5V typically)
+
+ Current (stall) -> 1200mA
