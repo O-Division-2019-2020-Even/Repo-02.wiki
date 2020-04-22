@@ -1,15 +1,29 @@
 # Motor sizing
-### mass of bot is
-400g->0.4kg
-### weight is
-0.4kg x 9.8 m/sec^2->3.92 N
+### SERVO MOTOR 1 (MG996r)
+ mass  is
+40g->0.04kg
+
 ### friction co-efficient taken=0.56
- F= 0.56 x 3.92 N = 2.195 N = 
+ F= 0.56 x 0.04 = 0.022 kg/cm
 
 T=FxD
- =2.195/100 N x 24 cm
+ = 0.022 x 24 cm
 
-T=52.68/100 kgcm
+T=0.537 kgcm
  
-=0.526 kgcm
 ### the rpm require from the data sheet->200rpm
+
+### SERVO MOTOR 2 (SG 90)
+
+Operating Voltage is +5V typically
+
+Torque: 2.5kg/cm
+
+Operating speed is 0.1s/60°
+
+Gear Type: Plastic
+
+Rotation : 0°-180°
+
+Weight of motor : 9gm
+
