@@ -64,13 +64,9 @@ assembly of both the sub-systems
 #include servo.h
 Servo servo1,servo3;
 
-int ledPin = 13; // select the pin for the LED
-
 void setup() {
 
 Serial.begin(9600);
-
-pinMode(ledPin, OUTPUT); // declare the ledPin as an OUTPUT
 
 servo1.attach(9);
 
@@ -105,8 +101,7 @@ delay(300); //give time to pick finger up before next slider move
 }
 
 void loop() {
+ (Cetk song)
 
-digitalWrite(ledPin,HIGH);
-
-/* playKey(according to the tune selected);
+playKey(71); playKey(60); playKey(83); playKey(170); delay(400); playKey(116); delay(2000);
 };
