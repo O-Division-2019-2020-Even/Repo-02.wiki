@@ -1,5 +1,5 @@
 # Motor sizing
-### SERVO MOTOR 1 (MG996r)
+## SERVO MOTOR 1 (MG996r)
  mass  is
 40g->0.04kg
 
@@ -13,11 +13,13 @@ T=0.537 kgcm
  
 ### the rpm require from the data sheet->200rpm
 
-### SERVO MOTOR 2 (SG 90)
+## SERVO MOTOR 2 (SG 90)
 
 Operating Voltage is +5V typically
 
-Torque: 2.5kg/cm
+### Torque: 2.5kg/cm
+
+### RPM of the motor is 60.
 
 Operating speed is 0.1s/60°
 
