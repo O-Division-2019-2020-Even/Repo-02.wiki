@@ -37,6 +37,9 @@ the horixontal sub-system
 assembly of both the sub-systems
 ![image](https://user-images.githubusercontent.com/59929891/79414377-11f9ed00-7fc8-11ea-97ca-54c9b770b262.png)
 
+### file attachement
+https://github.com/O-Division-2019-2020-Even/Repo-02/blob/master/Assembly.iam
+
 ### bill of materials
 ![image](https://user-images.githubusercontent.com/59929891/79424866-788a0580-7fde-11ea-9cbe-f1f804172962.png)
 ![image](https://user-images.githubusercontent.com/59929891/79427230-ee43a080-7fe1-11ea-9e00-57f6c5c6c0e1.png)
