@@ -47,6 +47,10 @@ playKey(71); playKey(60); playKey(83); playKey(170); delay(400); playKey(116); d
 
 
 ### the flow chart for our bot is 
+
+![image](https://user-images.githubusercontent.com/59929891/79959161-6b1ec080-84a1-11ea-9881-3302e6951f90.png)
+
+
 ### the circuit connection made in thinker cad:
 
 ![image](https://user-images.githubusercontent.com/59929891/79955876-0497a380-849d-11ea-856e-2762dcee726b.png)
