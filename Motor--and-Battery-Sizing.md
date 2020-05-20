@@ -10,7 +10,7 @@
 T=FxD
  = 0.022 x 24 cm
 
-T=0.537 kgcm
+T=0.537 kg/cm
  
 ### the rpm require from the data sheet->200rpm
 
